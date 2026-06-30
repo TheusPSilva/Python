@@ -1,0 +1,78 @@
+Exercício 1:
+print("Informe 3 valores: ")
+A,B,C=map(int,input().split())
+if(A>B and A>C):
+    print(f"O maior valor e {A}")
+elif(B>A and B>C):
+    print(f"O maior valor e {B}")
+elif(C>A and C>B):
+    print(f"O maior valor e {C}")
+else:
+    print("Os valores sao iguais")
+print("Informe 3 valores: ")
+A,B,C=map(int,input().split())
+maior=max(A,B,C)
+print(f"O maior valor e {maior}")
+
+Exercício 2:
+print("Informe o tempo gasto na viagem: ")
+tempo=int(input())
+print("Informe a velocidade media: ")
+velocidade=int(input())
+gasto=(tempo*velocidade)/12
+print(f"A quantidade de combustivel gasta e: {gasto:.3f}")
+
+Exercício 3:
+print("Informe o valor do saque: ")
+saque=float(input())
+print(f"Notas de 100: {saque//100}")
+print(f"Notas de 50: {saque//50}")
+print(f"Notas de 20: {saque//20}")
+print(f"Notas de 10: {saque//10}")
+print(f"Notas de 5: {saque//5}")
+print(f"Notas de 2: {saque//2}")
+print(f"Notas de 1: {saque//1}")
+
+Exercício 4:
+vetor=[]
+for i in range (10):
+    vetor.append(int(input()))
+    if (vetor[i]<=0):
+        vetor[i]=1
+print(vetor)
+
+Exercício 5:
+print("Informe a populacao de duas cidades: ")
+a,b=map(float,input().split())
+print("Informe a taxa de crescimento anual: ")
+ta,tb=map(int,input().split())
+tempo=0
+while(a<=b and tempo<=100):
+    a=a+a*(ta/100)
+    b=b+b*(tb/100)
+    tempo+=1
+if(tempo<=100):
+    print(f"Tempo gasto: {tempo}")
+else:
+    print("Mais de um seculo")
+
+
+Exercício 6:
+def fibo(n):
+    if(n<=2):
+        return(1)
+    return fibo(n-1)+fibo(n-2)
+n=0
+lista=[]
+while(n!=-1):
+    print("Informe um valor n: ")
+    n=int(input())
+    resultado=fibo(n)
+    lista.append(resultado)
+    print("sequencia: ",resultado)
+print(lista)
+s
+Exercício 7:
+Exercício 8:
+Exercício 9:
+Exercício 10:
