@@ -1,0 +1,32 @@
+
+def quicksort(A,inicio,fim):
+    if(inicio<fim):
+        resultado=particionar(A,inicio,fim)
+        A=resultado['vetor']
+        p=resultado['p']
+        A=quicksort(A,inicio,p-1)
+        A=quicksort(A,p+1,fim)
+    return A
+
+
+def particionar(A,inicio,fim):
+    pivo=A[fim]
+    i=inicio-1
+    for j in range(inicio,fim):
+        if(A[j]<=pivo):
+            i=i+1
+            aux=A[j]
+            A[j]=A[i]
+            A[i]=aux
+    aux2=A[fim]
+    A[fim]=A[i+1]
+    A[i+1]=aux2
+    
+    return{'vetor':A,'p':i+1}
+
+
+A=[2,34,12,33,5,3,99,1,2,4,6,8,10,1000,33,22,11,0,0]
+inicio=0
+fim=len(A)-1
+R=quicksort(A,inicio,fim)
+print(R)
